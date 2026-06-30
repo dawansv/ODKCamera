@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_saveRootPath">"DCIM/ODKCamera"</string>
+    <string name="ds_projectName">project_name</string>
+    <string name="ds_formId">form_id</string>
+    <string name="ds_uuid">uuid</string>
+</resources>

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ODK Camera</string>
+    <string name="open_msg">This app is designed to be run from ODK Collect</string>
+    <string name="capture_photo">Capture Photo</string>
+    <string name="capture_video">Capture Video</string>
+    <string name="play">Play</string>
+    <string name="retake">Retake</string>
+    <string name="done">Done</string>
+</resources>
